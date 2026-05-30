@@ -1,0 +1,20 @@
+pip install tensorflow opencv-python numpy requests
+
+ctrl+shift+p
+
+->python select interpreter
+
+->python 3.11
+
+pip install colorama
+python train.py
+python test1.py
+
+python test2_esp.py
+
+python test2_esp.py
+
+ "very mild demented.jpg",
+    "mild demented.jpg",
+    "moderately demented.jpg"
+    
